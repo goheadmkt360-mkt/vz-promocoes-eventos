@@ -52,7 +52,6 @@ menuToggle?.addEventListener("click", () => {
 siteNav?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", closeMenu);
 });
-document.querySelector(".header-cta-mobile")?.addEventListener("click", closeMenu);
 
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closeMenu();
