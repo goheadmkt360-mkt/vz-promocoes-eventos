@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Stand ilustrado VZ</title>
+  <desc id="description">Composição gráfica de um stand de eventos nas cores da VZ, com estrutura, iluminação e balcão de recepção.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="700" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#e3eee8"/><stop offset="1" stop-color="#c8ddd5"/></linearGradient>
+    <linearGradient id="wall" x1="176" y1="100" x2="435" y2="380" gradientUnits="userSpaceOnUse"><stop stop-color="#288e83"/><stop offset="1" stop-color="#145b56"/></linearGradient>
+    <linearGradient id="front" x1="365" y1="230" x2="514" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#f8f5e9"/><stop offset="1" stop-color="#d2dbce"/></linearGradient>
+    <linearGradient id="roof" x1="154" y1="110" x2="543" y2="245" gradientUnits="userSpaceOnUse"><stop stop-color="#f6f4df"/><stop offset="1" stop-color="#b4d16a"/></linearGradient>
+    <pattern id="slats" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M1 0v9" stroke="#103f3b" stroke-opacity=".29" stroke-width="2"/></pattern>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0v32" stroke="#167a73" stroke-opacity=".10"/></pattern>
+    <clipPath id="wallClip"><path d="M169 168l233 56v128l-233-56z"/></clipPath>
+    <clipPath id="counterClip"><path d="M359 343l98 24v44l-98-24z"/></clipPath>
+    <filter id="shadow" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h700v520H0z"/>
+  <path fill="url(#grid)" d="M0 0h700v520H0z"/>
+  <circle cx="535" cy="105" r="70" fill="#f4f4df" fill-opacity=".38"/>
+  <path d="M59 358l289-123 305 76-287 132z" fill="#15333a" opacity=".23" filter="url(#shadow)"/>
+  <!-- Raised floor and its edges -->
+  <path d="M75 346l271-113 280 69-271 119z" fill="#f7f3df"/>
+  <path d="M75 346l280 75v12L75 358z" fill="#a5b8a9"/>
+  <path d="M355 421l271-119v12L355 433z" fill="#779b8d"/>
+  <path d="M99 345l250-104 250 63-248 110z" stroke="#b9c8b2" stroke-width="1.5"/>
+  <path d="M130 353l248-105m-209 115l247-105m-204 117l246-106m-203 117l246-106m-201 118l244-108m-200 118l240-106" stroke="#bdcbb9" stroke-width="1.3"/>
+  <!-- Back wall and return -->
+  <path d="M169 168l233 56v128l-233-56z" fill="url(#wall)"/>
+  <g clip-path="url(#wallClip)" opacity=".55"><path d="M161 140h250v220H161z" fill="url(#slats)"/></g>
+  <path d="M402 224l77-34v127l-77 35z" fill="#104d48"/>
+  <path d="M169 168l77-33 233 55-77 34z" fill="#60aa96"/>
+  <path d="M193 194l157 38v60l-157-38z" fill="#1b6a62" stroke="#56a697" stroke-width="2"/>
+  <path d="M208 220l22 26 34-31 21 45 35-24" stroke="#bcd96d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Roof, luminous fascia and columns -->
+  <path d="M139 142l104-45 299 70-104 46z" fill="url(#roof)" stroke="#a5b99c" stroke-width="1.5"/>
+  <path d="M139 142l299 71v18l-299-71z" fill="#167a73"/>
+  <path d="M438 213l104-46v18l-104 46z" fill="#105b55"/>
+  <path d="M154 155l271 65" stroke="#c9dd73" stroke-width="3" stroke-linecap="round"/>
+  <path d="M146 160l13 3v157l-13-4z" fill="#226c63"/>
+  <path d="M159 163l7-3v156l-7 4z" fill="#0e524c"/>
+  <path d="M523 194l12-5v131l-12 5z" fill="#15665e"/>
+  <path d="M517 192l6 2v131l-6-2z" fill="#3b897a"/>
+  <path d="M245 181l2 10m81 10l2 10m79 9l2 10" stroke="#e2ea9e" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#f7f2bd" stroke="#508675" stroke-width="2"><ellipse cx="247" cy="192" rx="8" ry="4"/><ellipse cx="330" cy="212" rx="8" ry="4"/><ellipse cx="411" cy="231" rx="8" ry="4"/></g>
+  <!-- Reception counter -->
+  <path d="M359 343l49-21 99 23-50 22z" fill="#fff9df" stroke="#a9bca6" stroke-width="1.5"/>
+  <path d="M359 343l98 24v44l-98-24z" fill="url(#front)"/>
+  <g clip-path="url(#counterClip)" opacity=".35"><path d="M350 330h120v90H350z" fill="url(#slats)"/></g>
+  <path d="M457 367l50-22v44l-50 22z" fill="#92b1a3"/>
+  <path d="M365 350l86 21" stroke="#167a73" stroke-width="3"/>
+  <!-- Small floor and lighting details -->
+  <path d="M199 319l25-11 26 6-25 12z" fill="#d8e0c9"/><path d="M218 322v-26l7 2v27z" fill="#688d7b"/>
+  <path d="M203 293l22-9 27 6-23 10z" fill="#f3f0d9"/>
+  <path d="M545 301l13-6 13 4-13 6z" fill="#b6cbb7"/><path d="M552 300v-20l10 2v19z" fill="#3b7966"/>
+  <path d="M557 281c-14-8-13-19-9-25 8 6 12 13 10 24 3-14 10-21 17-23 2 12-4 20-17 25" fill="#518f71"/>
+  <g stroke="#167a73" stroke-opacity=".45" stroke-width="1.5"><path d="M53 92h26m-13-13v26M616 407h22m-11-11v22"/></g>
+</svg>

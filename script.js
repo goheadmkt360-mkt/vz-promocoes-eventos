@@ -32,6 +32,16 @@ function validateServiceSelection() {
 
 serviceInputs.forEach((input) => input.addEventListener("change", validateServiceSelection));
 
+document.querySelectorAll("[data-service]").forEach((link) => {
+  link.addEventListener("click", () => {
+    const selectedInput = serviceInputs.find((input) => input.value === link.dataset.service);
+    if (selectedInput) {
+      selectedInput.checked = true;
+      validateServiceSelection();
+    }
+  });
+});
+
 briefingForm?.addEventListener("submit", (event) => {
   event.preventDefault();
   validateServiceSelection();
