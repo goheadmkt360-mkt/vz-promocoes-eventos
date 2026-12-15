@@ -176,9 +176,8 @@ h1 span, .section-heading h2 span, .training-wrap h2 span, .about-copy h2 span {
   .services-section { padding-top: 25px; }
   .service-grid { grid-template-columns: 1fr; }
   .service-card { min-height: 0; padding: 20px; }
-  .service-card h3 { margin-top: 12px; }
+  .service-card h3 { margin-top: 12px; line-height: 1.22; }
   .service-card h3 br { display: none; }
-  .service-card h3 br::after { content: " "; }
   .training-wrap { gap: 15px; }
   .footer-main, .footer-bottom { flex-wrap: wrap; }
 }
