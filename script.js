@@ -1,6 +1,40 @@
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector("#site-nav");
 
+const carousel = document.querySelector("[data-carousel]");
+if (carousel) {
+  const slides = [...carousel.querySelectorAll(".hero-slide")];
+  const buttons = [...carousel.querySelectorAll("[data-slide]")];
+  const pause = carousel.querySelector(".carousel-pause");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let current = 0;
+  let playing = !reducedMotion.matches;
+  let timer;
+
+  function showSlide(index) {
+    current = (index + slides.length) % slides.length;
+    slides.forEach((slide, i) => { slide.hidden = i !== current; });
+    buttons.forEach((button, i) => {
+      if (i === current) button.setAttribute("aria-current", "true");
+      else button.removeAttribute("aria-current");
+    });
+  }
+
+  function schedule() {
+    window.clearInterval(timer);
+    if (playing && !document.hidden) timer = window.setInterval(() => showSlide(current + 1), 5000);
+    pause.textContent = playing ? "Ⅱ" : "▶";
+    pause.setAttribute("aria-label", playing ? "Pausar carrossel" : "Reproduzir carrossel");
+  }
+
+  buttons.forEach((button, i) => button.addEventListener("click", () => { showSlide(i); schedule(); }));
+  pause.addEventListener("click", () => { playing = !playing; schedule(); });
+  reducedMotion.addEventListener("change", () => { playing = !reducedMotion.matches; schedule(); });
+  document.addEventListener("visibilitychange", schedule);
+  showSlide(0);
+  schedule();
+}
+
 function closeMenu() {
   if (!menuToggle || !siteNav) return;
   menuToggle.setAttribute("aria-expanded", "false");
